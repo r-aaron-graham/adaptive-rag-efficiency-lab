@@ -2,6 +2,30 @@
 
 An offline retrieval experiment inspired by AMIE and RadCopilot. The fixed baseline ranks runbook snippets by lexical overlap. The adaptive variant bypasses ranking when it finds a single known runbook ID. Both use the same synthetic corpus, queries, relevance labels, and abstention rules.
 
+## Retrieval architecture
+
+```mermaid
+flowchart TD
+    Q[Synthetic query] --> F[Fixed lexical ranking]
+    Q --> A{Exactly one known ID?}
+    A -->|No| R[Rank corpus]
+    A -->|Yes| S[Original shortcut]
+    A -->|Yes| G{All non-stop-word terms covered?}
+    G -->|Yes| T[Guarded shortcut]
+    G -->|No| R
+    F --> V[Compare citations and abstentions]
+    S --> V
+    T --> V
+    R --> V
+    V --> M[Context words and latency]
+```
+
+### Engineering interpretation
+
+The experiment tests a routing trade-off: bypassing retrieval work may sacrifice evidence completeness. The guarded variant restores the observed baseline citation accuracy on the existing fixture, but also restores its mean context size. This is not evidence of a net cost or latency improvement.
+
+For a stronger follow-up experiment, freeze the routing rule before evaluating a separate held-out corpus. Include multi-document questions, unknown identifiers, paraphrases and distractors. Report exact-set accuracy, abstention errors and context size independently from machine-dependent timing. No LLM answer-quality or token-cost claim is supported by this retrieval-only fixture.
+
 ## Try the benchmark
 
 Python 3.11 or later. No third-party dependencies or credentials.
