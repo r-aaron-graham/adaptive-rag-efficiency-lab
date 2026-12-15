@@ -16,4 +16,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install bandit==1.8.6
-      - run: python -m bandit -r -lll -ii benchmark.py
+      - run: python -m bandit -r -lll -ii benchmark.py challenge.py
