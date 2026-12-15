@@ -1,0 +1,715 @@
+{
+  "fixed": {
+    "exact_citations": 14,
+    "cases": 18,
+    "correct_abstentions": 4,
+    "abstention_cases": 4,
+    "mean_context_words": 12.5,
+    "rows": [
+      {
+        "category": "direct",
+        "query": "s01 new circuit order",
+        "expected": [
+          "s01"
+        ],
+        "citations": [
+          "s01"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "direct",
+        "query": "s04 missed installation",
+        "expected": [
+          "s04"
+        ],
+        "citations": [
+          "s04"
+        ],
+        "exact": true,
+        "context_words": 11
+      },
+      {
+        "category": "direct",
+        "query": "failed circuit test",
+        "expected": [
+          "s02"
+        ],
+        "citations": [
+          "s02"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "direct",
+        "query": "duplicate invoice",
+        "expected": [
+          "s03"
+        ],
+        "citations": [
+          "s03"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "mixed",
+        "query": "s01 and missed installation",
+        "expected": [
+          "s01",
+          "s04"
+        ],
+        "citations": [
+          "s01",
+          "s04"
+        ],
+        "exact": true,
+        "context_words": 23
+      },
+      {
+        "category": "mixed",
+        "query": "s03 and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s05",
+          "s03"
+        ],
+        "exact": true,
+        "context_words": 25
+      },
+      {
+        "category": "mixed",
+        "query": "s02 and s06",
+        "expected": [
+          "s02",
+          "s06"
+        ],
+        "citations": [
+          "s02",
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 28
+      },
+      {
+        "category": "mixed",
+        "query": "duplicate invoice and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s03",
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 25
+      },
+      {
+        "category": "overlap",
+        "query": "s07 returned modem serial number",
+        "expected": [
+          "s07"
+        ],
+        "citations": [
+          "s07",
+          "s08"
+        ],
+        "exact": false,
+        "context_words": 24
+      },
+      {
+        "category": "overlap",
+        "query": "lost modem serial number",
+        "expected": [
+          "s08"
+        ],
+        "citations": [
+          "s08",
+          "s07"
+        ],
+        "exact": false,
+        "context_words": 24
+      },
+      {
+        "category": "overlap",
+        "query": "s06 port move inventory",
+        "expected": [
+          "s06"
+        ],
+        "citations": [
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "overlap",
+        "query": "s05 service dates billing review",
+        "expected": [
+          "s05"
+        ],
+        "citations": [
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 13
+      },
+      {
+        "category": "paraphrase",
+        "query": "customer billed twice for one purchase",
+        "expected": [
+          "s03"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "paraphrase",
+        "query": "technician never arrived for setup",
+        "expected": [
+          "s04"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "s99",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how do we reset a password",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how long is the modem warranty",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "what is the service ticket retention period",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      }
+    ],
+    "false_abstentions": 2,
+    "false_retrievals": 0,
+    "by_category": {
+      "direct": {
+        "exact": 4,
+        "cases": 4
+      },
+      "mixed": {
+        "exact": 4,
+        "cases": 4
+      },
+      "overlap": {
+        "exact": 2,
+        "cases": 4
+      },
+      "paraphrase": {
+        "exact": 0,
+        "cases": 2
+      },
+      "unanswerable": {
+        "exact": 4,
+        "cases": 4
+      }
+    }
+  },
+  "adaptive": {
+    "exact_citations": 13,
+    "cases": 18,
+    "correct_abstentions": 4,
+    "abstention_cases": 4,
+    "mean_context_words": 10.5,
+    "rows": [
+      {
+        "category": "direct",
+        "query": "s01 new circuit order",
+        "expected": [
+          "s01"
+        ],
+        "citations": [
+          "s01"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "direct",
+        "query": "s04 missed installation",
+        "expected": [
+          "s04"
+        ],
+        "citations": [
+          "s04"
+        ],
+        "exact": true,
+        "context_words": 11
+      },
+      {
+        "category": "direct",
+        "query": "failed circuit test",
+        "expected": [
+          "s02"
+        ],
+        "citations": [
+          "s02"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "direct",
+        "query": "duplicate invoice",
+        "expected": [
+          "s03"
+        ],
+        "citations": [
+          "s03"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "mixed",
+        "query": "s01 and missed installation",
+        "expected": [
+          "s01",
+          "s04"
+        ],
+        "citations": [
+          "s01"
+        ],
+        "exact": false,
+        "context_words": 12
+      },
+      {
+        "category": "mixed",
+        "query": "s03 and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s03"
+        ],
+        "exact": false,
+        "context_words": 12
+      },
+      {
+        "category": "mixed",
+        "query": "s02 and s06",
+        "expected": [
+          "s02",
+          "s06"
+        ],
+        "citations": [
+          "s02",
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 28
+      },
+      {
+        "category": "mixed",
+        "query": "duplicate invoice and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s03",
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 25
+      },
+      {
+        "category": "overlap",
+        "query": "s07 returned modem serial number",
+        "expected": [
+          "s07"
+        ],
+        "citations": [
+          "s07"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "overlap",
+        "query": "lost modem serial number",
+        "expected": [
+          "s08"
+        ],
+        "citations": [
+          "s08",
+          "s07"
+        ],
+        "exact": false,
+        "context_words": 24
+      },
+      {
+        "category": "overlap",
+        "query": "s06 port move inventory",
+        "expected": [
+          "s06"
+        ],
+        "citations": [
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "overlap",
+        "query": "s05 service dates billing review",
+        "expected": [
+          "s05"
+        ],
+        "citations": [
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 13
+      },
+      {
+        "category": "paraphrase",
+        "query": "customer billed twice for one purchase",
+        "expected": [
+          "s03"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "paraphrase",
+        "query": "technician never arrived for setup",
+        "expected": [
+          "s04"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "s99",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how do we reset a password",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how long is the modem warranty",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "what is the service ticket retention period",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      }
+    ],
+    "false_abstentions": 2,
+    "false_retrievals": 0,
+    "by_category": {
+      "direct": {
+        "exact": 4,
+        "cases": 4
+      },
+      "mixed": {
+        "exact": 2,
+        "cases": 4
+      },
+      "overlap": {
+        "exact": 3,
+        "cases": 4
+      },
+      "paraphrase": {
+        "exact": 0,
+        "cases": 2
+      },
+      "unanswerable": {
+        "exact": 4,
+        "cases": 4
+      }
+    }
+  },
+  "guarded_adaptive": {
+    "exact_citations": 15,
+    "cases": 18,
+    "correct_abstentions": 4,
+    "abstention_cases": 4,
+    "mean_context_words": 11.833333333333334,
+    "rows": [
+      {
+        "category": "direct",
+        "query": "s01 new circuit order",
+        "expected": [
+          "s01"
+        ],
+        "citations": [
+          "s01"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "direct",
+        "query": "s04 missed installation",
+        "expected": [
+          "s04"
+        ],
+        "citations": [
+          "s04"
+        ],
+        "exact": true,
+        "context_words": 11
+      },
+      {
+        "category": "direct",
+        "query": "failed circuit test",
+        "expected": [
+          "s02"
+        ],
+        "citations": [
+          "s02"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "direct",
+        "query": "duplicate invoice",
+        "expected": [
+          "s03"
+        ],
+        "citations": [
+          "s03"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "mixed",
+        "query": "s01 and missed installation",
+        "expected": [
+          "s01",
+          "s04"
+        ],
+        "citations": [
+          "s01",
+          "s04"
+        ],
+        "exact": true,
+        "context_words": 23
+      },
+      {
+        "category": "mixed",
+        "query": "s03 and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s05",
+          "s03"
+        ],
+        "exact": true,
+        "context_words": 25
+      },
+      {
+        "category": "mixed",
+        "query": "s02 and s06",
+        "expected": [
+          "s02",
+          "s06"
+        ],
+        "citations": [
+          "s02",
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 28
+      },
+      {
+        "category": "mixed",
+        "query": "duplicate invoice and disputed charge",
+        "expected": [
+          "s03",
+          "s05"
+        ],
+        "citations": [
+          "s03",
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 25
+      },
+      {
+        "category": "overlap",
+        "query": "s07 returned modem serial number",
+        "expected": [
+          "s07"
+        ],
+        "citations": [
+          "s07"
+        ],
+        "exact": true,
+        "context_words": 12
+      },
+      {
+        "category": "overlap",
+        "query": "lost modem serial number",
+        "expected": [
+          "s08"
+        ],
+        "citations": [
+          "s08",
+          "s07"
+        ],
+        "exact": false,
+        "context_words": 24
+      },
+      {
+        "category": "overlap",
+        "query": "s06 port move inventory",
+        "expected": [
+          "s06"
+        ],
+        "citations": [
+          "s06"
+        ],
+        "exact": true,
+        "context_words": 14
+      },
+      {
+        "category": "overlap",
+        "query": "s05 service dates billing review",
+        "expected": [
+          "s05"
+        ],
+        "citations": [
+          "s05"
+        ],
+        "exact": true,
+        "context_words": 13
+      },
+      {
+        "category": "paraphrase",
+        "query": "customer billed twice for one purchase",
+        "expected": [
+          "s03"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "paraphrase",
+        "query": "technician never arrived for setup",
+        "expected": [
+          "s04"
+        ],
+        "citations": [],
+        "exact": false,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "s99",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how do we reset a password",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "how long is the modem warranty",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      },
+      {
+        "category": "unanswerable",
+        "query": "what is the service ticket retention period",
+        "expected": [],
+        "citations": [],
+        "exact": true,
+        "context_words": 0
+      }
+    ],
+    "false_abstentions": 2,
+    "false_retrievals": 0,
+    "by_category": {
+      "direct": {
+        "exact": 4,
+        "cases": 4
+      },
+      "mixed": {
+        "exact": 4,
+        "cases": 4
+      },
+      "overlap": {
+        "exact": 3,
+        "cases": 4
+      },
+      "paraphrase": {
+        "exact": 0,
+        "cases": 2
+      },
+      "unanswerable": {
+        "exact": 4,
+        "cases": 4
+      }
+    }
+  }
+}

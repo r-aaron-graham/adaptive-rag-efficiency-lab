@@ -21,3 +21,5 @@ jobs:
         run: |
           docker run --rm reviewer-smoke > benchmark-output.json
           python -c 'import json; r=json.load(open("benchmark-output.json")); assert [r[k]["exact_citations"] for k in ("fixed", "adaptive", "guarded_adaptive")] == [10, 9, 10]'
+          docker run --rm --network none --read-only reviewer-smoke python challenge.py > challenge-output.json
+          diff -u results-challenge-v1.json challenge-output.json

@@ -1,0 +1,32 @@
+{
+  "documents": {
+    "s01": "For a new circuit order, validate the service address before booking installation.",
+    "s02": "For a failed circuit test, capture the port reading and open a repair ticket.",
+    "s03": "For a duplicate invoice, attach both invoice numbers to a billing ticket.",
+    "s04": "For a missed installation, contact dispatch and offer the next appointment.",
+    "s05": "For a disputed charge, record the service dates and request a billing review.",
+    "s06": "For a port move, record the old port and the new port in inventory.",
+    "s07": "For a returned modem, scan the serial number and issue a receipt.",
+    "s08": "For a lost modem, record the serial number in the inventory ticket."
+  },
+  "cases": [
+    {"category":"direct","query":"s01 new circuit order","expected":["s01"]},
+    {"category":"direct","query":"s04 missed installation","expected":["s04"]},
+    {"category":"direct","query":"failed circuit test","expected":["s02"]},
+    {"category":"direct","query":"duplicate invoice","expected":["s03"]},
+    {"category":"mixed","query":"s01 and missed installation","expected":["s01","s04"]},
+    {"category":"mixed","query":"s03 and disputed charge","expected":["s03","s05"]},
+    {"category":"mixed","query":"s02 and s06","expected":["s02","s06"]},
+    {"category":"mixed","query":"duplicate invoice and disputed charge","expected":["s03","s05"]},
+    {"category":"overlap","query":"s07 returned modem serial number","expected":["s07"]},
+    {"category":"overlap","query":"lost modem serial number","expected":["s08"]},
+    {"category":"overlap","query":"s06 port move inventory","expected":["s06"]},
+    {"category":"overlap","query":"s05 service dates billing review","expected":["s05"]},
+    {"category":"paraphrase","query":"customer billed twice for one purchase","expected":["s03"]},
+    {"category":"paraphrase","query":"technician never arrived for setup","expected":["s04"]},
+    {"category":"unanswerable","query":"s99","expected":[]},
+    {"category":"unanswerable","query":"how do we reset a password","expected":[]},
+    {"category":"unanswerable","query":"how long is the modem warranty","expected":[]},
+    {"category":"unanswerable","query":"what is the service ticket retention period","expected":[]}
+  ]
+}
